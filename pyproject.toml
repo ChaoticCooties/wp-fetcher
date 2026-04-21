@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wp-fetcher"
+version = "0.1.0"
+description = "Async WordPress plugin fetcher for security research"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+wp-fetcher = "wp_fetcher.__main__:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0.0"]
+
+[project.urls]
+Repository = "https://github.com/chaoticcooties/wp-fetcher"
